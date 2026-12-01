@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal - State University</title>
+  <style>
+    /* Focus Styles (Crucial for Keyboard Navigation) */
+    *:focus-visible {
+      outline: 3px solid #0056b3;
+      outline-offset: 2px;
+    }
+
+    /* Skip to Main Content Link Styling */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 0;
+      background: #0056b3;
+      color: white;
+      padding: 10px 20px;
+      z-index: 100;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .skip-link:focus {
+      top: 0;
+    }
+
+    /* Basic structural styling for demonstration purposes */
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      color: #222; /* High contrast text */
+      background-color: #f9f9f9;
+    }
+    header, nav, main, footer, section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    header { background-color: #fff; border-bottom: 2px solid #ccc; }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 20px; }
+    nav a { color: #0056b3; text-decoration: underline; font-weight: bold; }
+    .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+    section { background: white; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 4px; }
+    form div { margin-bottom: 15px; }
+    label { display: block; font-weight: bold; margin-bottom: 5px; }
+    input[type="text"], select, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+    button { background-color: #0056b3; color: white; padding: 10px 20px; border: none; font-weight: bold; cursor: pointer; }
+    button:hover { background-color: #004085; }
+    .required { color: #d93025; }
+  </style>
+</head>
+<body>
+
+  <!-- Keyboard Accessibility: Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Semantic Header -->
+  <header role="banner">
+    <div class="logo">
+      <!-- Image with descriptive alt text -->
+      <img src="university-logo.png" alt="State University Emblem" width="150" height="50">
+    </div>
+    <h1>State University Student Portal</h1>
+  </header>
+
+  <!-- Semantic Navigation with descriptive ARIA label -->
+  <nav aria-label="Main Portal Navigation">
+    <ul>
+      <li><a href="#dashboard" aria-current="page">Dashboard</a></li>
+      <li><a href="#courses">My Courses</a></li>
+      <li><a href="#finances">Financial Aid</a></li>
+      <li><a href="#support">Student Support</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <div class="grid">
+      
+      <div class="primary-column">
+        
+        <section aria-labelledby="announcements-heading">
+          <h2 id="announcements-heading">Campus Announcements</h2>
+          
+          <article>
+            <h3>Fall Semester Registration Details</h3>
+            <p>Published on October 26, 2026</p>
+            <p>Priority registration open next Monday. Check your degree audit prior to picking classes.</p>
+            <a href="#" aria-label="Read full article on Fall Semester Registration Details">Read More</a>
+          </article>
+        </section>
+
+        <section aria-labelledby="metrics-heading">
+          <h2 id="metrics-heading">Graduation Pathway Progress</h2>
+          <figure>
+            <img src="progress-chart.png" alt="Bar chart showing credit completion over 4 years. Detail provided in the following table.">
+            <figcaption>
+              <h3>Data Table: Required vs. Completed Credits</h3>
+              <table border="1" cellpadding="5">
+                <thead>
+                  <tr>
+                    <th scope="col">Academic Year</th>
+                    <th scope="col">Required Credits</th>
+                    <th scope="col">Completed Credits</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Year 1</th>
+                    <td>30</td>
+                    <td>32</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Year 2</th>
+                    <td>60</td>
+                    <td>64</td>
+                  </tr>
+                </tbody>
+              </table>
+            </figcaption>
+          </figure>
+        </section>
+
+      </div>
+
+      <aside class="sidebar-column" aria-label="Student Services Forms">
+        
+        <section aria-labelledby="form-heading">
+          <h2 id="form-heading">Course Drop/Add Request</h2>
+          
+          <form action="#" method="post">
+            
+            <div>
+              <label Fil for="student-id">Student ID Number <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="student-id" name="studentId" required aria-required="true">
+            </div>
+
+            <div>
+              <label for="term-select">Select Term <span class="required" aria-hidden="true">*</span></label>
+              <select id="term-select" name="term" required>
+                <option value="">-- Please select a term --</option>
+                <option value="fall2026">Fall 2026</option>
+                <option value="spring2027">Spring 2027</option>
+              </select>
+            </div>
+
+            <!-- Fieldset and Legend grouping related radio choices -->
+            <fieldset>
+              <legend>Request Type <span class="required" aria-hidden="true">*</span></legend>
+              <div>
+                <input type="radio" id="type-add" name="requestType" value="add" required>
+                <label for="type-add">Add Course</label>
+              </div>
+              <div>
+                <input type="radio" id="type-drop" name="requestType" value="drop">
+                <label for="type-drop">Drop Course</label>
+              </div>
+            </fieldset>
+
+            <div>
+              <label for="reason-text">Reason for Request (Optional)</label>
+              <textarea id="reason-text" name="reason" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Submit Request</button>
+            
+          </form>
+        </section>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <hr>
+    <p>&copy; 2026 State University. All rights reserved.</p>
+    <p>Contact Student Support: <a href="mailto:support@stateuniversity.edu">support@stateuniversity.edu</a></p>
+  </footer>
+
+</body>
+</html>

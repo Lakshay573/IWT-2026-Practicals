@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Demonstration Page</title>
+
+  <!-- External CSS Link -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS Block -->
+  <style>
+    /* Internal CSS overrides or adds page-specific rules */
+    header {
+      background: linear-gradient(135deg, #3182ce, #2b6cb0);
+      color: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #edf2f7;
+      color: #2d3748;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Internal Styled Header -->
+  <header>
+    <!-- ID Selector Example -->
+    <h1 id="main-title">Mastering CSS Styling</h1>
+    <p style="color: #e2e8f0; font-size: 1.1rem;">Demonstrating Inline, Internal, and External CSS</p>
+  </header>
+
+  <!-- Class Selector & External CSS Card -->
+  <div class="card">
+    <h2>1. Selectors & Typography</h2>
+    <p>
+      This block uses an <span class="highlight-text">External CSS</span> class selector (`.card`) to manage layout, padding, and borders. The typography uses scalable units like <code class="badge">rem</code> and <code class="badge">em</code>.
+    </p>
+  </div>
+
+  <!-- Inline CSS Example -->
+  <div class="card">
+    <h2>2. Inline CSS Example</h2>
+    <p style="color: #c53030; font-size: 1.15em; font-weight: bold; border-left: 4px solid #c53030; padding-left: 12px;">
+      This specific paragraph is styled directly using an inline `style="..."` attribute inside the HTML tag, giving it the highest specificity.
+    </p>
+  </div>
+
+  <!-- Colors & Units Showcase -->
+  <div class="card">
+    <h2>3. Colors and Units Showcase</h2>
+    <p>CSS supports multiple color formats (Hex, RGB, Named colors) and measurement units:</p>
+    <ul>
+      <li><strong style="color: #e53e3e;">Hex Color (`#e53e3e`)</strong> - Pixel unit (`px`) for fixed borders or spacing.</li>
+      <li><strong style="color: rgb(56, 161, 105);">RGB Color (`rgb(56, 161, 105)`)</strong> - Relative unit (`rem`) tied to root font size.</li>
+      <li><strong style="color: darkorange;">Named Color (`darkorange`)</strong> - Percentage unit (`%`) for fluid sizing.</li>
+    </ul>
+  </div>
+
+</body>
+</html>

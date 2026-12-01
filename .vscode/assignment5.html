@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City College of Technology</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body class="bg-light">
+
+    <!-- 1. Top Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">City College</a>
+            
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#eng">Engineering</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mgmt">Management</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comp">Computer Applications</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Main Bootstrap Container -->
+    <div class="container my-5">
+
+        <!-- Page Heading -->
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-primary">Welcome to City College</h1>
+            <p class="lead text-muted">Quality education for a brighter future.</p>
+        </div>
+
+        <!-- 3. Three Responsive Columns (Stacked on Mobile, 3-in-a-row on Large Screens) -->
+        <div class="row">
+
+            <!-- Section 1: Engineering -->
+            <div class="col-12 col-lg-4 mb-4" id="eng">
+                <div class="p-4 bg-white border rounded text-center">
+                    <h3 class="text-primary">Engineering</h3>
+                    <p class="text-muted">
+                        Learn Mechanical, Civil, and Electrical Engineering with hands-on lab training.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 2: Management -->
+            <div class="col-12 col-lg-4 mb-4" id="mgmt">
+                <div class="p-4 bg-white border rounded text-center">
+                    <h3 class="text-success">Management</h3>
+                    <p class="text-muted">
+                        Build leadership and business skills with our BBA and MBA programs.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 3: Computer Applications -->
+            <div class="col-12 col-lg-4 mb-4" id="comp">
+                <div class="p-4 bg-white border rounded text-center">
+                    <h3 class="text-info">Computer Applications</h3>
+                    <p class="text-muted">
+                        Master coding, web development, and software design through BCA and MCA.
+                    </p>
+                </div>
+            </div>
+
+        </div> <!-- End of Row -->
+
+    </div> <!-- End of Container -->
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p class="mb-0">&copy; 2026 City College. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS (Needed for mobile menu button to work) -->
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>
